@@ -7,7 +7,23 @@
 <meta name="description" content="Mustafa Bacaksız: freelance video editörü (reels, uzun video, color grading) ve makine mühendisliği öğrencisi (SolidWorks, Ansys, AutoCAD).">
 <meta property="og:title" content="Mustafa Bacaksız — Kurgu ve Mühendislik">
 <meta property="og:description" content="Reels ve uzun video kurgusu, color grading, SolidWorks tasarım projeleri.">
-<meta property="og:image" content="assets/img/og.jpg">
+<meta property="og:image" content="https://mbmakes.github.io/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mustafa Bacaksız portfolyo sitesinin ana sayfası">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mbmakes.github.io/">
+<meta property="og:site_name" content="Mustafa Bacaksız">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mustafa Bacaksız — Kurgu ve Mühendislik">
+<meta name="twitter:description" content="Reels ve uzun video kurgusu, color grading, SolidWorks tasarım projeleri.">
+<meta name="twitter:image" content="https://mbmakes.github.io/assets/img/og.jpg">
+<meta name="author" content="Mustafa Bacaksız">
+<link rel="canonical" href="https://mbmakes.github.io/">
+<link rel="modulepreload" href="./assets/vendor/three/build/three.module.js">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mustafa Bacaksız","url":"https://mbmakes.github.io/","jobTitle":"Freelance video editor and mechanical engineering student","sameAs":["https://instagram.com/mustafa.bcksz","https://github.com/mbmakes"],"knowsAbout":["Video editing","Color grading","SolidWorks","Ansys","Adobe Premiere Pro","DaVinci Resolve"]}</script>
 <meta name="theme-color" content="#050C1F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1838'/%3E%3Cpath d='M14 46V18l18 18 18-18v28' fill='none' stroke='%23DCE8FF' stroke-width='5'/%3E%3Ccircle cx='50' cy='46' r='5' fill='%23FF4D3D'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,10 +54,14 @@ a{color:inherit}
 .btn.ghost:hover{border-color:var(--ink)}
 :focus-visible{outline:2px solid var(--rec);outline-offset:3px}
 .tc{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;padding:12px 18px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:600;text-decoration:none;transition:top .15s}
+.skip:focus{top:12px}
+main:focus{outline:none}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main" data-t="skip">Ana içeriğe geç</a>
 
 <style>
 .top{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(5vw,18px);background:linear-gradient(var(--bg),rgba(5,12,31,0));transition:background .3s}
@@ -61,7 +81,7 @@ a{color:inherit}
     <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#13285A"/><path d="M14 46V18l18 18 18-18v28" fill="none" stroke="#DCE8FF" stroke-width="5"/><circle cx="50" cy="46" r="5" fill="#FF4D3D"/></svg>
     <span>Mustafa Bacaksız</span>
   </a>
-  <nav class="menu" aria-label="Bölümler">
+  <nav class="menu" aria-label="Bölümler" data-al="sections">
     <a href="#kurgu" data-t="nav.edit">Kurgu</a>
     <a href="#hizmetler" data-t="nav.services">Hizmetler</a>
     <a href="#muhendislik" data-t="nav.eng">Mühendislik</a>
@@ -74,6 +94,7 @@ a{color:inherit}
   </div>
 </header>
 
+<main id="main" tabindex="-1">
 <style>
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:110px 0 40px;background:radial-gradient(1200px 700px at 78% 30%,#13285A 0%,rgba(19,40,90,0) 70%),var(--bg);overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(900px 600px at 75% 35%,#000 0%,transparent 75%);opacity:.55;pointer-events:none}
@@ -107,7 +128,7 @@ a{color:inherit}
           <a class="btn ghost" href="#muhendislik" data-t="hero.cta2">Mühendislik projeleri</a>
         </div>
       </div>
-      <div class="vp" id="heroVp" aria-label="Manta kanat mekanizmasının döndürülebilir 3D modeli">
+      <div class="vp" id="heroVp" aria-label="Manta modelinin döndürülebilir 3D görünümü" data-al="herovp">
         <div class="vpcap"><span><b>Manta</b> · SolidWorks</span><span data-t="vp.drag">Sürükleyip döndür</span></div>
       </div>
     </div>
@@ -144,11 +165,11 @@ a{color:inherit}
       <h2 data-t="edit.title">Kurgu işleri</h2>
       <p class="lead" data-t="edit.lead">Premiere Pro'da kurgulanmış, yayınlanmış müşteri işleri. Kısa format ritmi, altyazı, ses tasarımı ve renk bir arada.</p>
     </div>
-    <div class="clients" aria-label="Müşteriler">
+    <div class="clients" aria-label="Müşteriler" data-al="clients">
       <small data-t="edit.clients">Birlikte çalıştıklarım</small>
       <b>Emin San</b><b>Salih Sincar</b><b>Enes Karaduman</b><b>Öziçtenler İnşaat</b>
     </div>
-    <div class="chips" id="chips" role="group" aria-label="Filtre"></div>
+    <div class="chips" id="chips" role="group" aria-label="Filtre" data-al="filter"></div>
     <div class="reels" id="reels"></div>
   </div>
 </section>
@@ -179,7 +200,7 @@ a{color:inherit}
         <div class="raw" aria-hidden="true"></div>
         <div class="bar"></div>
         <span class="lbl l" data-t="grade.before">Ham görünüm</span><span class="lbl r" data-t="grade.after">Renk düzenlenmiş</span>
-        <input type="range" min="0" max="100" value="50" id="cmpIn" aria-label="Karşılaştırma çizgisi">
+        <input type="range" min="0" max="100" value="50" id="cmpIn" aria-label="Karşılaştırma çizgisi" data-al="cmp">
       </div>
       <p class="note" data-t="grade.note">Soldaki ham görünüm, karşılaştırma için tarayıcıda canlandırılmıştır. Sağdaki, teslim edilen renk düzenlenmiş videodur.</p>
     </div>
@@ -245,7 +266,7 @@ a{color:inherit}
         <ul data-t="svc.4l"><li>İsim kartı ve alt yazı bandı</li><li>Logo animasyonu</li><li>Drone çekimine çizgi efekti</li></ul>
       </article>
     </div>
-    <div class="flow" aria-label="Çalışma süreci">
+    <div class="flow" aria-label="Çalışma süreci" data-al="process">
       <div><i>1</i><b data-t="flow.1t">Brief</b><span data-t="flow.1p">Hedefi, platformu ve tarzı konuşuyoruz.</span></div>
       <div><i>2</i><b data-t="flow.2t">İlk kurgu</b><span data-t="flow.2p">Çekimleri alıp ilk versiyonu hazırlıyorum.</span></div>
       <div><i>3</i><b data-t="flow.3t">Revizyon</b><span data-t="flow.3p">Notlarınıza göre düzenliyorum.</span></div>
@@ -280,7 +301,8 @@ a{color:inherit}
 .pm{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#EEF2F8,#C9D3E3);aspect-ratio:16/10;box-shadow:0 30px 70px rgba(0,0,0,.4)}
 .pm video,.pm img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
 .pm .inset{position:absolute;right:12px;bottom:12px;width:34%;aspect-ratio:auto;border-radius:12px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden}
-.pm .inset img{position:static;display:block;width:100%;height:auto}
+.pm .inset.wide{width:46%}
+.pm .inset img,.pm .inset video{position:static;display:block;width:100%;height:auto}
 .pt h3{font-size:clamp(24px,2.6vw,32px);margin-bottom:14px}
 .pt p{color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
@@ -303,7 +325,7 @@ a{color:inherit}
     <div class="lab">
       <div class="vp" id="labVp"><div class="vpcap"><span id="labCap"></span><span data-t="vp.drag2">Sürükle · kaydırarak yakınlaştır</span></div></div>
       <div class="spec">
-        <div class="tabs" id="mtabs" role="group" aria-label="Model"></div>
+        <div class="tabs" id="mtabs" role="group" aria-label="Model" data-al="model"></div>
         <h3 id="mTitle"></h3>
         <p id="mDesc"></p>
         <dl id="mSpec"></dl>
@@ -317,34 +339,34 @@ a{color:inherit}
 
     <div class="proj">
       <article class="pr">
-        <div class="pm"><video src="assets/video/eng-motor.mp4" muted loop playsinline autoplay preload="metadata" poster="assets/img/eng-motor.jpg" aria-label="Krank mili ve piston montaj animasyonu"></video></div>
+        <div class="pm"><video src="assets/video/eng-motor.mp4" muted loop playsinline autoplay preload="metadata" poster="assets/img/eng-motor.jpg" aria-label="Krank mili ve piston montaj animasyonu" data-al="v1"></video></div>
         <div class="pt">
-          <h3 data-t="p1.t">Üç silindirli krank–piston mekanizması</h3>
-          <p data-t="p1.p">Krank mili, biyel kolu (gövde ve kep), piston, segman ve piston pimi ayrı parçalar olarak modellendi, montajda birleştirildi. Mekanizmanın hareketi SolidWorks animasyonuyla doğrulandı.</p>
-          <div class="tags"><span>SolidWorks</span><span data-t="tag.asm">Montaj</span><span data-t="tag.motion">Hareket analizi</span><span data-t="tag.6p">6 parça</span></div>
+          <h3 data-t="p1.t">Dört silindirli krank–piston mekanizması</h3>
+          <p data-t="p1.p">Krank mili, biyel kolu (gövde ve kep), piston, segman ve piston pimi ayrı parçalar olarak modellendi ve montajda birleştirildi. Montajın hareketi SolidWorks'te animasyon olarak hazırlandı.</p>
+          <div class="tags"><span>SolidWorks</span><span data-t="tag.asm">Montaj</span><span data-t="tag.motion">Animasyon</span></div>
         </div>
       </article>
       <article class="pr">
-        <div class="pm"><video src="assets/video/eng-manta.mp4" muted loop playsinline autoplay preload="metadata" poster="assets/img/eng-manta.jpg" aria-label="Manta montaj demosu"></video><div class="inset"><img src="assets/img/krankshaft.png" alt="Kanat tahrik eskizi" loading="lazy"></div></div>
+        <div class="pm"><img src="assets/img/manta-render.jpg" alt="Manta mekanizmasının SolidWorks render görüntüsü" data-alt="mrender" width="1600" height="900" loading="lazy"><div class="inset wide"><video src="assets/video/manta-explode.mp4" muted loop playsinline autoplay preload="metadata" poster="assets/img/manta-explode.jpg" aria-label="Manta montajının patlatılmış görünümü animasyonu" data-al="v2"></video></div></div>
         <div class="pt">
           <h3 data-t="p2.t">Manta: kanat çırpan mekanizma tasarımı</h3>
-          <p data-t="p2.p">Manta vatozundan esinlenen, kanatları dalga hareketiyle çırpan bir gövde. Kanat kökü, kanat ucu ve bağlayıcılar simetrik olarak modellendi; tahrik için eliptik kam, kam tutucu, dişli rulman yatağı ve krank mili tasarlandı. Tasarım devam ediyor.</p>
-          <div class="tags"><span>SolidWorks</span><span data-t="tag.bio">Biyomimetik</span><span data-t="tag.cam">Kam mekanizması</span><span data-t="tag.20p">20+ parça</span></div>
+          <p data-t="p2.p">Manta vatozlarından esinlenen bir mekanizma. Amaç, vatozun kanat çırpma hareketini 3D baskıyla üretilebilecek, daha uygun maliyetli bir mekanik modele dönüştürmekti. Motorla dönen bir düzenek, uçlardaki oluklu kamlar ve oluklarda ilerleyen bilyeli takipçiler aracılığıyla iki kanadı dikey ve eş zamanlı hareket ettirecek şekilde tasarlandı. Şu an dijital tasarım aşamasında: fiziksel prototip üretilmedi ve mekanizma test edilmedi.</p>
+          <div class="tags"><span>SolidWorks</span><span data-t="tag.bio">Biyomimetik</span><span data-t="tag.cam">Oluklu kam</span><span data-t="tag.digital">Dijital tasarım</span></div>
         </div>
       </article>
       <article class="pr">
-        <div class="pm"><img src="assets/img/mangal-exploded.jpg" alt="Mangal patlatılmış montaj görünümü" loading="lazy"></div>
+        <div class="pm"><img src="assets/img/mangal-exploded.jpg" alt="Mangal patlatılmış montaj görünümü" data-alt="mangal" loading="lazy"></div>
         <div class="pt">
           <h3 data-t="p3.t">Tekerlekli sac metal mangal</h3>
-          <p data-t="p3.p">Sac metal kasa, profil ayaklar, ızgara ve raf. Tüm parçaların teknik resimleri ve ölçülendirmesi hazırlandı, patlatılmış montaj görünümü çıkarıldı.</p>
-          <div class="tags"><span>SolidWorks</span><span data-t="tag.sheet">Sac metal</span><span data-t="tag.draw">Teknik resim</span><span data-t="tag.explode">Patlatılmış görünüm</span></div>
+          <p data-t="p3.p">Sac kasa, profil çerçeve, ızgara ve raf; dört tekerlek ve bağlantı elemanlarıyla tamamlanan montaj. Montajın patlatılmış görünümü hazırlandı.</p>
+          <div class="tags"><span>SolidWorks</span><span data-t="tag.sheet">Sac metal</span><span data-t="tag.explode">Patlatılmış görünüm</span></div>
         </div>
       </article>
       <article class="pr">
-        <div class="pm"><video src="assets/video/eng-koltuk.mp4" muted loop playsinline autoplay preload="metadata" poster="assets/img/eng-koltuk.jpg" aria-label="Motosiklet arka koltuk montajı"></video></div>
+        <div class="pm"><video src="assets/video/eng-koltuk.mp4" muted loop playsinline autoplay preload="metadata" poster="assets/img/eng-koltuk.jpg" aria-label="Motosiklet arka koltuk montajı" data-al="v3"></video></div>
         <div class="pt">
           <h3 data-t="p4.t">Motosiklet sissy bar ve bagaj</h3>
-          <p data-t="p4.p">Yolcu sırt dayanağı, minder, taşıyıcı ayaklar ve bagaj sepetinden oluşan aksesuar montajı. IGES olarak dışa aktarıldı.</p>
+          <p data-t="p4.p">Yolcu sırt dayanağı, minder, taşıyıcı ayaklar ve bagaj taşıyıcısı ile bağlantı elemanlarından oluşan aksesuar montajı. IGES olarak dışa aktarıldı.</p>
           <div class="tags"><span>SolidWorks</span><span data-t="tag.asm">Montaj</span><span>IGES</span></div>
         </div>
       </article>
@@ -420,6 +442,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
   </div>
 </section>
+</main>
 <footer><div class="wrap"><span>© 2026 Mustafa Bacaksız</span><span data-t="foot">Isparta, Türkiye</span></div></footer>
 
 <style>
@@ -432,8 +455,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .ph::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);border:6px solid transparent;border-top:8px solid var(--rec)}
 @media(max-width:600px){.tl .tc{min-width:0;font-size:12px}.track a{font-size:0;padding:0}.track a.on{font-size:11.5px;padding:0 8px;flex:4}}
 </style>
-<nav class="tl" aria-label="Zaman çizelgesi">
-  <span class="tc" id="tc">00:00:00:00</span>
+<nav class="tl" aria-label="Zaman çizelgesi" data-al="timeline">
+  <span class="tc" id="tc" aria-hidden="true">00:00:00:00</span>
   <div class="track" id="track">
     <a href="#hero" style="--f:1" data-t="tl.intro">Giriş</a>
     <a href="#kurgu" style="--f:1.6" data-t="nav.edit">Kurgu</a>
@@ -442,7 +465,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <a href="#muhendislik" style="--f:1.8" data-t="nav.eng">Mühendislik</a>
     <a href="#hakkinda" style="--f:.8" data-t="nav.about">Hakkında</a>
     <a href="#iletisim" style="--f:.7" data-t="nav.contact">İletişim</a>
-    <div class="ph" id="ph"></div>
+    <div class="ph" id="ph" aria-hidden="true"></div>
   </div>
 </nav>
 
@@ -456,8 +479,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .modal .cap{position:absolute;left:0;right:0;top:calc(100% + 10px);text-align:center;font-size:14px;color:var(--mute)}
 @media(max-width:700px){.modal .x{right:6px;top:6px;z-index:2}.modal .box{height:auto;width:100%}}
 </style>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video oynatıcı">
-  <div class="box"><video id="mv" controls playsinline></video><button class="x" id="mx" type="button" aria-label="Kapat">×</button><div class="cap" id="mcap"></div></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Video oynatıcı" data-al="player">
+  <div class="box"><video id="mv" controls playsinline></video><button class="x" id="mx" type="button" aria-label="Kapat" data-al="close">×</button><div class="cap" id="mcap"></div></div>
 </div>
 
 <script>
@@ -470,43 +493,52 @@ en:{"nav.edit":"Editing","nav.services":"Services","nav.eng":"Engineering","nav.
 "svc.title":"Services","svc.lead":"You send the raw footage, you get back a video ready to post. Every project gets its own quote.","svc.1t":"Reels and short-form","svc.1p":"Edits for Instagram, TikTok and Shorts that hook in the first second and hold to the end.","svc.1l":"<li>Hook and pacing</li><li>Dynamic captions</li><li>Sound effects and music</li>","svc.2t":"Long-form video","svc.2p":"Smooth, engaging storytelling for YouTube videos, interviews and promo films.","svc.2l":"<li>Story editing</li><li>B-roll and transitions</li><li>Audio cleanup</li>","svc.3t":"Color grading","svc.3p":"Color correction and cinematic looks in DaVinci Resolve.","svc.3l":"<li>Shot matching</li><li>Skin tone protection</li><li>Brand look</li>","svc.4t":"Graphics and effects","svc.4p":"Graphics and visual effects added in Premiere Pro.","svc.4l":"<li>Name cards and lower thirds</li><li>Logo animation</li><li>Outline effects on drone footage</li>",
 "flow.1t":"Brief","flow.1p":"We talk goal, platform and style.","flow.2t":"First cut","flow.2p":"I take the footage and build the first version.","flow.3t":"Revisions","flow.3p":"I refine it based on your notes.","flow.4t":"Delivery","flow.4p":"A ready-to-post file in the right format.","svc.quote":"Tell me about your project and I'll send you a quote.","svc.cta":"Get a quote",
 "eng.title":"Engineering","eng.lead":"Individual projects I designed in SolidWorks. The models below run live in your browser: rotate and zoom them.","ctrl.wire":"Wireframe","ctrl.spin":"Auto-rotate","ctrl.reset":"Reset",
-"p1.t":"Three-cylinder crank–piston mechanism","p1.p":"Crankshaft, connecting rod (body and cap), piston, ring and gudgeon pin were modelled as separate parts and joined in an assembly. The motion was verified with a SolidWorks animation.","tag.asm":"Assembly","tag.motion":"Motion study","tag.6p":"6 parts",
-"p2.t":"Manta: a flapping-wing mechanism","p2.p":"A body inspired by the manta ray, flapping its wings in a wave motion. Wing root, wing tip and connectors were modelled symmetrically; an elliptical cam, cam holder, geared bearing housing and crankshaft were designed to drive it. Work in progress.","tag.bio":"Biomimetic","tag.cam":"Cam mechanism","tag.20p":"20+ parts",
-"p3.t":"Sheet metal barbecue on casters","p3.p":"Sheet metal body, profile legs, grill and shelf. Technical drawings with dimensions were prepared for every part, plus an exploded assembly view.","tag.sheet":"Sheet metal","tag.draw":"Technical drawing","tag.explode":"Exploded view",
-"p4.t":"Motorcycle sissy bar and rack","p4.p":"An accessory assembly of passenger backrest, cushion, mounting legs and luggage rack. Exported as IGES.",
+"p1.t":"Four-cylinder crank–piston mechanism","p1.p":"Crankshaft, connecting rod (body and cap), piston, ring and gudgeon pin were modelled as separate parts and joined in an assembly. The motion of the assembly was prepared as a SolidWorks animation.","tag.asm":"Assembly","tag.motion":"Animation","tag.6p":"6 parts",
+"p2.t":"Manta: a flapping-wing mechanism","p2.p":"A mechanism inspired by manta rays. The goal was to turn the ray's wing-flapping motion into a more affordable mechanical model that could be made by 3D printing. A motor-driven rotating assembly, grooved cams at its ends and ball followers running in the grooves are designed to move both wings up and down together. It is currently a digital design: no physical prototype has been made and the mechanism has not been tested.","tag.bio":"Biomimetic","tag.cam":"Grooved cam","tag.digital":"Digital design",
+"p3.t":"Sheet metal barbecue on casters","p3.p":"Sheet metal body, profile frame, grill and shelf, completed with four casters and fasteners. An exploded view of the assembly was prepared.","tag.sheet":"Sheet metal","tag.draw":"Technical drawing","tag.explode":"Exploded view",
+"p4.t":"Motorcycle sissy bar and rack","p4.p":"An accessory assembly of passenger backrest, cushion, mounting legs and luggage rack with fasteners. Exported as IGES.",
 "sk.1":"Design and analysis","sk.sw":"parts, assemblies, sheet metal, drawings","sk.ansys":"CFD, static, strength","sk.acad":"2D drafting","sk.cft":"turbomachinery design","sk.2":"Software","sk.mat":"computation, simulation","sk.3":"Editing","sk.pr":"editing, graphics, effects","sk.lang":"English <small>B2</small>",
 "about.title":"About me","f.school":"University","f.dept":"Department","f.deptv":"Mech. Eng., 3rd year","f.city":"City","f.lang":"Languages","f.langv":"Turkish, English (B2)",
 "about.big":"I'm 21, a third-year mechanical engineering student, and I edit video professionally.","about.p1":"I started editing as a hobby and turned it into work. Today I freelance for brands and creators. Reels are my main field, and I bring the same care to long-form video.","about.p2":"On the engineering side, 3D modelling in SolidWorks is my strength; I run flow and strength analyses in Ansys and use MATLAB and CFturbo. I'm open to internships and project work.",
 "c.title":"Let's work together","c.lead":"Write to me about an editing project, an internship or an engineering collaboration. Instagram is the fastest way to reach me.","foot":"Isparta, Türkiye"},
 tr:{}};
+Object.assign(T.en,{"skip":"Skip to main content","al.sections":"Sections","al.timeline":"Timeline","al.filter":"Filter","al.herovp":"Rotatable 3D view of the Manta model","al.cmp":"Comparison slider","al.player":"Video player","al.close":"Close","al.model":"Model","al.clients":"Clients","al.process":"Work process","al.v1":"Crank and piston assembly animation","al.v2":"Manta exploded assembly animation","al.v3":"Motorcycle rear seat assembly","alt.mrender":"SolidWorks render of the Manta mechanism","alt.mangal":"Exploded assembly view of the barbecue","meta.title":"Mustafa Bacaksız — Video Editing and Engineering","meta.desc":"Mustafa Bacaksız: freelance video editor (reels, long-form, color grading) and mechanical engineering student (SolidWorks, Ansys, AutoCAD)."});
 document.querySelectorAll('[data-t]').forEach(e=>T.tr[e.dataset.t]=e.innerHTML);
+document.querySelectorAll('[data-al]').forEach(e=>T.tr['al.'+e.dataset.al]=e.getAttribute('aria-label'));
+document.querySelectorAll('[data-alt]').forEach(e=>T.tr['alt.'+e.dataset.alt]=e.getAttribute('alt'));
+T.tr['meta.title']=document.title;T.tr['meta.desc']=document.querySelector('meta[name=description]').content;
 const M={
-manta:{tr:["Manta mekanizması","Kanat kökü, kanat ucu ve bağlayıcılardan oluşan simetrik kanat montajı. Gövde ve tahrik parçaları tasarım aşamasında."],en:["Manta mechanism","Symmetric wing assembly of wing roots, wing tips and connectors. Body and drive parts are in design."],file:"assets/models/manta.glb",spec:{tr:[["Parça","8 gövde"],["Format","3MF → GLB"],["Yazılım","SolidWorks"]],en:[["Parts","8 bodies"],["Format","3MF → GLB"],["Software","SolidWorks"]]}},
-pulley:{tr:["Kasnak–braket montajı","Taban, braket, kasnak, pullar, imbus cıvata, cıvata ve somundan oluşan montaj. SolidWorks dersinin final projesi."],en:["Pulley–bracket assembly","Base, bracket, pulley, washers, socket head screw, bolt and nut in one assembly. Final project of the SolidWorks course."],file:"assets/models/pulley.glb",spec:{tr:[["Parça","8 parça"],["Format","IGES → GLB"],["Yazılım","SolidWorks"]],en:[["Parts","8 parts"],["Format","IGES → GLB"],["Software","SolidWorks"]]}},
-vize:{tr:["Vize parçası","SolidWorks vize sınavında modellediğim parça; IGES olarak teslim edildi."],en:["Midterm part","The part I modelled in the SolidWorks midterm exam, delivered as IGES."],file:"assets/models/vize.glb",spec:{tr:[["Format","IGES → GLB"],["Yazılım","SolidWorks"]],en:[["Format","IGES → GLB"],["Software","SolidWorks"]]}}};
+manta:{tr:["Manta mekanizması","SolidWorks'te tasarlanan Manta montajı. Dijital tasarım aşamasında: fiziksel prototip henüz üretilmedi."],en:["Manta mechanism","The Manta assembly designed in SolidWorks. It is a digital design: no physical prototype has been made yet."],file:"assets/models/manta.glb",spec:{tr:[["Yazılım","SolidWorks"],["Durum","Dijital tasarım"]],en:[["Software","SolidWorks"],["Status","Digital design"]]}},
+pulley:{tr:["Kasnak–braket montajı","SolidWorks'te modellediğim kasnak ve braket montajı; birden fazla bağlantı elemanı içeriyor."],en:["Pulley–bracket assembly","A pulley and bracket assembly I modelled in SolidWorks, including several fasteners."],file:"assets/models/pulley.glb",spec:{tr:[["Format","IGES → GLB"],["Yazılım","SolidWorks"]],en:[["Format","IGES → GLB"],["Software","SolidWorks"]]}}
+};
 const R=[
 {id:"canavar",c:"emin",t:"1500 HP Canavar",d:"0:36"},{id:"porsche",c:"emin",t:"Ahlaksız Porsche",d:"1:12"},{id:"ikiz",c:"emin",t:"İkiz Porscheler",d:"1:17"},{id:"chiba",c:"emin",t:"Chiba",d:"1:21"},
 {id:"68karat",c:"kuyum",t:"68 Karat",d:"0:44"},{id:"suyolu",c:"kuyum",t:"Su Yolu Bileklik",d:"1:07"},{id:"basturk",c:"insaat",t:"Baştürk Apartmanı",d:"0:51"},
 {id:"uras",c:"emin",t:"Uras İndiriyor",d:"0:32"},{id:"yorumlar",c:"emin",t:{tr:"Yorumlardan Reels",en:"Reels from Comments"},d:"0:42"},{id:"eminsan-short",c:"emin",t:"Emin San Short",d:"0:52"}];
 const C={emin:"Emin San",kuyum:{tr:"Kuyumcu",en:"Jeweller"},insaat:"Öziçtenler İnşaat"};
 let L="tr";const tx=v=>typeof v==="string"?v:v[L];
-const vids=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{rootMargin:"120px"});
-function strip(){const s=document.getElementById('strip');s.innerHTML=R.slice(0,6).map(r=>`<a href="#kurgu" data-open="${r.id}"><img src="assets/img/${r.id}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="assets/video/${r.id}-preview.mp4"></video><span>${tx(r.t)}</span></a>`).join('');s.querySelectorAll('video').forEach(v=>vids.observe(v))}
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const vids=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src)v.src=v.dataset.src;if(!RM)v.play().catch(()=>{})}else v.pause()}),{rootMargin:"120px"});
+function strip(){const s=document.getElementById('strip');s.innerHTML=R.slice(0,6).map(r=>`<a href="#kurgu" data-open="${r.id}" aria-label="${tx(r.t)}: ${L==='tr'?'videoyu aç':'play video'}"><img src="assets/img/${r.id}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="assets/video/${r.id}-preview.mp4"></video><span>${tx(r.t)}</span></a>`).join('');s.querySelectorAll('video').forEach(v=>vids.observe(v))}
 let F="all";
 function chips(){const k=["all","emin","kuyum","insaat"];document.getElementById('chips').innerHTML=k.map(x=>`<button type="button" data-f="${x}" aria-pressed="${x===F}">${x==="all"?(L==="tr"?"Tümü":"All"):tx(C[x])}</button>`).join('')}
-function reels(){const g=document.getElementById('reels');g.innerHTML=R.map(r=>`<button type="button" class="reel" data-open="${r.id}" data-c="${r.c}" ${F!=="all"&&F!==r.c?"hidden":""}><div class="fr"><img src="assets/img/${r.id}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="assets/video/${r.id}-preview.mp4"></video><span class="play"><svg width="16" height="16" viewBox="0 0 16 16" fill="#DCE8FF"><path d="M4 2l10 6-10 6z"/></svg></span><span class="dur tc">${r.d}</span></div><h3>${tx(r.t)}</h3><p>${tx(C[r.c])}</p></button>`).join('');g.querySelectorAll('video').forEach(v=>vids.observe(v))}
+function reels(){const g=document.getElementById('reels');g.innerHTML=R.map(r=>`<button type="button" class="reel" aria-label="${tx(r.t)}, ${tx(C[r.c])}: ${L==='tr'?'videoyu aç':'play video'}" data-open="${r.id}" data-c="${r.c}" ${F!=="all"&&F!==r.c?"hidden":""}><div class="fr"><img src="assets/img/${r.id}.jpg" alt="" loading="lazy"><video muted loop playsinline preload="none" data-src="assets/video/${r.id}-preview.mp4"></video><span class="play"><svg width="16" height="16" viewBox="0 0 16 16" fill="#DCE8FF"><path d="M4 2l10 6-10 6z"/></svg></span><span class="dur tc">${r.d}</span></div><h3>${tx(r.t)}</h3><p>${tx(C[r.c])}</p></button>`).join('');g.querySelectorAll('video').forEach(v=>vids.observe(v))}
 document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.f;chips();document.querySelectorAll('.reel').forEach(r=>r.hidden=F!=="all"&&F!==r.dataset.c)});
 const modal=document.getElementById('modal'),mv=document.getElementById('mv');let last;
-function openV(id){const r=R.find(x=>x.id===id);if(!r)return;last=document.activeElement;mv.src=`assets/video/${id}.mp4`;mv.poster=`assets/img/${id}.jpg`;document.getElementById('mcap').textContent=`${tx(r.t)} · ${tx(C[r.c])}`;modal.classList.add('open');document.getElementById('mx').focus();mv.play().catch(()=>{})}
-function closeV(){modal.classList.remove('open');mv.pause();mv.removeAttribute('src');mv.load();last&&last.focus()}
+function openV(id){const r=R.find(x=>x.id===id);if(!r)return;last=document.activeElement;mv.src=`assets/video/${id}.mp4`;mv.poster=`assets/img/${id}.jpg`;document.getElementById('mcap').textContent=`${tx(r.t)} · ${tx(C[r.c])}`;modal.classList.add('open');for(const q of ['main','#top','.tl','footer'])document.querySelector(q).inert=true;document.getElementById('mx').focus();mv.play().catch(()=>{})}
+function closeV(){modal.classList.remove('open');for(const q of ['main','#top','.tl','footer'])document.querySelector(q).inert=false;mv.pause();mv.removeAttribute('src');mv.load();last&&last.focus()}
 document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openV(o.dataset.open)}});
 document.getElementById('mx').onclick=closeV;modal.addEventListener('click',e=>{if(e.target===modal)closeV()});
 document.addEventListener('keydown',e=>{if(e.key==="Escape"&&modal.classList.contains('open'))closeV()});
 document.querySelectorAll('video[autoplay]').forEach(v=>vids.observe(v));
+if(RM)document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause()});
 const cmp=document.getElementById('cmp'),cin=document.getElementById('cmpIn');cin.addEventListener('input',()=>cmp.style.setProperty('--x',cin.value+'%'));
 let cur="manta";
 function spec(){const m=M[cur];document.getElementById('mTitle').textContent=m[L][0];document.getElementById('mDesc').textContent=m[L][1];document.getElementById('labCap').innerHTML=`<b>${m[L][0]}</b>`;document.getElementById('mSpec').innerHTML=m.spec[L].map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('');document.getElementById('mtabs').innerHTML=Object.keys(M).map(k=>`<button type="button" data-m="${k}" aria-pressed="${k===cur}">${M[k][L][0]}</button>`).join('')}
-function setLang(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(v!=null)e.innerHTML=v});document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));strip();chips();reels();spec();try{localStorage.setItem('lang',l)}catch(e){}}
+function setLang(l){L=l;document.documentElement.lang=l;document.querySelectorAll('[data-t]').forEach(e=>{const v=T[l][e.dataset.t];if(v!=null)e.innerHTML=v});
+document.querySelectorAll('[data-al]').forEach(e=>{const v=T[l]['al.'+e.dataset.al];if(v)e.setAttribute('aria-label',v)});
+document.querySelectorAll('[data-alt]').forEach(e=>{const v=T[l]['alt.'+e.dataset.alt];if(v)e.setAttribute('alt',v)});
+document.title=T[l]['meta.title'];document.querySelector('meta[name=description]').content=T[l]['meta.desc'];document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));strip();chips();reels();spec();try{localStorage.setItem('lang',l)}catch(e){}}
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
 let pref=null;try{pref=localStorage.getItem('lang')}catch(e){}
 setLang(pref||((navigator.language||"tr").toLowerCase().startsWith("tr")?"tr":"en"));
@@ -517,7 +549,7 @@ const menu=[...document.querySelectorAll('.menu a')];
 function onScroll(){const y=scrollY,H=document.documentElement.scrollHeight-innerHeight;top.classList.toggle('solid',y>40);
 let idx=0;secs.forEach((s,i)=>{if(s&&s.offsetTop-innerHeight*.4<=y)idx=i});
 const s=secs[idx],n=secs[idx+1],a=links[idx];const st=s.offsetTop,en=n?n.offsetTop:document.documentElement.scrollHeight;const p=Math.min(1,Math.max(0,(y+innerHeight*.4-st)/(en-st)));
-ph.style.left=(a.offsetLeft+a.offsetWidth*(y>=H-2?1:p))+'px';links.forEach((l,i)=>l.classList.toggle('on',i===idx));menu.forEach(m=>m.classList.toggle('on',m.getAttribute('href')===a.getAttribute('href')));
+ph.style.left=(a.offsetLeft+a.offsetWidth*(y>=H-2?1:p))+'px';links.forEach((l,i)=>{l.classList.toggle('on',i===idx);if(i===idx)l.setAttribute('aria-current','location');else l.removeAttribute('aria-current')});menu.forEach(m=>m.classList.toggle('on',m.getAttribute('href')===a.getAttribute('href')));
 const f=Math.round((H?y/H:0)*180*30);const pad=v=>String(v).padStart(2,'0');tc.textContent=`00:${pad(Math.floor(f/1800))}:${pad(Math.floor(f/30)%60)}:${pad(f%30)}`}
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 }
